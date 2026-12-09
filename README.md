@@ -11,6 +11,8 @@ A single-page portfolio covering my experience in cloud automation and infrastru
 - Light and dark theme
 - Interactive hero illustration drawn as inline SVG: each tech tile jumps to the Skills section and the AI board jumps to Projects
 - Sections: Home, About, Case Study, Skills, Experience, Projects, Contact
+- Responsive layouts for desktop, tablet and phone. On phones the navigation is a menu with icons, and on tablets the tabs show an icon and a word
+- On phones and tablets (up to 900 px wide), the Experience section starts zoomed out so the whole timeline is visible. The Zoom buttons let you read it closer, and you can swipe sideways when it is zoomed in
 - Built with AI assistance, as a single `index.html` file with no frameworks
 
 ## Bot protection
@@ -31,7 +33,7 @@ My contact details and resume are protected from automated scraping:
 
 ## Notes
 
-- Best viewed on a desktop or laptop. Mobile and tablet layouts are still being worked on.
+- Layouts adapt to desktop, tablet (641 to 900 px wide) and phone (up to 640 px wide). Larger screens use the desktop layout.
 - Logos and product names (AWS, Microsoft Azure, Google Cloud, Jenkins, Chef, Git, HCLTech) are trademarks of their respective owners, used for identification only. No affiliation or endorsement is implied.
 
 &copy; 2026 BalaGaneshKumar D. All rights reserved.
